@@ -1,0 +1,11 @@
+[
+	{
+		"Username":"testqa@gmail.com",
+		"Password":"Test@123",
+		"Location":"Kenya",
+		"DisplayGroup":"Web-Cards",
+		"Product":"CardSale $100 Autogen",
+		"Product_Qty":1,
+		"PaymentMode":"Card Connect API"
+	}
+]
